@@ -1,3 +1,5 @@
+# Git
+
 ## 브랜치 전략
 
 - 스토리(Story) 별로 feature 브랜치 명명
@@ -24,9 +26,9 @@
 - [Add] : 프로젝트 생성, 파일 생성, API 추가, SMP 추가
 - [Git] : 깃 머지 관련 커밋에 적용
 
-## 코딩 스타일
+# 코딩 스타일
 
-### Design Pattern
+## Design Pattern
 
 - Clean Architecture
     - **MVVM** + Combine
@@ -43,7 +45,7 @@
                 - RxSwift와 잘섞인다
                 - 깔끔하다!
 
-### SwiftLint를 사용하지 않고 코드 스타일 규약
+## SwiftLint를 사용하지 않고 코드 스타일 규약
 
 1. MARK는 함수 바로 윗줄에 작성
     - MARK 기준
@@ -91,13 +93,13 @@
         
     - 매개변수 3개 이상부터 개행
 
-### 변수명
+## 변수명
 
 1. 변수명에는 전치사 없애기
 2. UIKit Import 시 `Label`, `ImageView` 등 타입명 명시
 3. `get`, `set` 지양
 
-### 폴더링
+## 폴더링
 
 - 화면별로 폴더를 나눔
 - ViewController의 경우 따로 폴더에 속하지 않음
@@ -112,7 +114,7 @@
 	- Model
 ```
 
-### View 관련 코드 스타일
+## View 관련 코드 스타일
 
 - 스토리보드 X, SnapKit X
 - CustomView 내에 위치
