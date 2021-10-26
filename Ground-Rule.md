@@ -87,7 +87,7 @@
 8. 매개변수 개행 기준
     - ~~configure에서 Page guide at column~~
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f202ca04-e83c-43e4-943e-939e8663267e/Untitled.png)
+      ![image](https://user-images.githubusercontent.com/43032377/138827145-e7053f0f-f042-44f1-b2d7-5f2cac2ab80c.png)
         
     - 매개변수 3개 이상부터 개행
 
