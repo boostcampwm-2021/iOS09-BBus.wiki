@@ -7,7 +7,6 @@
 
 - rebase merge
 - [브랜치 전략](https://www.figma.com/file/Fo539b0emEy9UvKvBuCKmZ/BBus?node-id=0%3A1)
-    
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6ea9ae0b-73e2-419e-9b88-6b28e075e702/Untitled.png)
 
 
@@ -134,3 +133,28 @@ lazy var titleLabel: UILabel = {
 - 테스트 단위 : `internal function` 기준
 - 테스트 코드 작성 시간 지정 : `30분`
     - `18:30-19:00`
+
+# 기타
+
+## 주차별 리더 👑
+
+- Week1 : 민상킹
+- Week2 : 태훈킹
+- Week3 : 지수퀸
+- Week4 : 수정퀸
+
+## 체크인 시간
+
+- 주중 체크인 : 코어타임 근무 필수
+- 주중 체크아웃 : 19:00 이후 자율
+    - `task`
+- 주말 : 커밋 금지 ❌
+- 6주차 [크런치 기간] 예외
+
+## 코드 리뷰 방식
+
+-
+
+## 회고방법
+
+- **`노션`**
