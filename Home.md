@@ -6,13 +6,17 @@
 |<img src="https://ca.slack-edge.com/T02B3276ZT4-U02C6GMQGTB-4082b2edb8b9-72" width=120>|<img src="https://avatars.githubusercontent.com/u/43032377?v=4" width=120>|<img src="https://i.imgur.com/ewsANUD.jpg" width=120>|<img src="https://user-images.githubusercontent.com/43032377/138319027-cdea425b-ca18-4ff0-b0ef-9656394c7d64.png" width=120>|
 
 ## 🤙 그라운드 룰 및 코딩 컨벤션
-[링크](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule)
+- [Git](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule#git)
+
+- [코딩 스타일](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule#코딩-스타일)
+
+- [기타](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule#기타)
 
 ## 🛠 BackLog
 [링크](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
 
 ## 🚰 화면 플로우 차트
-<img src="https://user-images.githubusercontent.com/65349445/138859633-75b61a5c-8b60-4931-acad-6afad9a0fc93.jpg" width="600">
+<img src="https://user-images.githubusercontent.com/65349445/138859633-75b61a5c-8b60-4931-acad-6afad9a0fc93.jpg">
 
 [피그마에서 보기](https://www.figma.com/file/XsVvX0TyGMxvBZ2t9bqgtt/BoostBus?node-id=0%3A1)
 
