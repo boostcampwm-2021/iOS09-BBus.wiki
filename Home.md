@@ -12,7 +12,7 @@
 [링크](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
 
 ## 🚰 화면 플로우 차트
-<img src="https://i.imgur.com/vI2FLhv.png" width="600">
+<img src="https://user-images.githubusercontent.com/65349445/138859633-75b61a5c-8b60-4931-acad-6afad9a0fc93.jpg" width="600">
 
 [피그마에서 보기](https://www.figma.com/file/XsVvX0TyGMxvBZ2t9bqgtt/BoostBus?node-id=0%3A1)
 
