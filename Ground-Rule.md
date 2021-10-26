@@ -45,7 +45,7 @@
                 - RxSwift와 잘섞인다
                 - 깔끔하다!
 
-## SwiftLint를 사용하지 않고 코드 스타일 규약
+## 세부 규약 (SwiftLint X)
 
 1. MARK는 함수 바로 윗줄에 작성
     - MARK 기준
@@ -114,7 +114,7 @@
 	- Model
 ```
 
-## View 관련 코드 스타일
+## View
 
 - 스토리보드 X, SnapKit X
 - CustomView 내에 위치
