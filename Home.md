@@ -1,9 +1,9 @@
 ## 🚌 캠퍼들의 출퇴근을 책임진다. BoostBus!
 
 ## 💁💁‍♀️Members
-|S002_강민상|S013_김태훈|S045_이지수|S057_최수정|
+|[S002_강민상](https://github.com/FreeDeveloper97)|[S013_김태훈](https://github.com/Modyhoon)|[S045_이지수](https://github.com/tmfrlrkvlek)|[S057_최수정](https://github.com/sujeong000)|
 |:--------:|:--------:|:--------:|:--------:|
-|||||
+|<img src="https://ca.slack-edge.com/T02B3276ZT4-U02C6GMQGTB-4082b2edb8b9-72" width=120>|<img src="https://avatars.githubusercontent.com/u/43032377?v=4" width=120>|<img src="https://i.imgur.com/ewsANUD.jpg" width=120>|<img src="https://user-images.githubusercontent.com/43032377/138319027-cdea425b-ca18-4ff0-b0ef-9656394c7d64.png" width=120>|
 
 ## 🔑 그라운드 룰 및 코딩 컨벤션
 
