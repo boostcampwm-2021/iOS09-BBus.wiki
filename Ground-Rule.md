@@ -3,11 +3,12 @@
 - 스토리(Story) 별로 feature 브랜치 명명
 - main - develop - feature 세개의 브랜치 사용
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8e8ffa3c-815a-4acb-b267-bf308bfbecc4/Untitled.png)
+![image](https://user-images.githubusercontent.com/43032377/138827103-f3424be2-31df-483e-bc58-14500f0953b2.png)
 
 - rebase merge
 - [브랜치 전략](https://www.figma.com/file/Fo539b0emEy9UvKvBuCKmZ/BBus?node-id=0%3A1)
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6ea9ae0b-73e2-419e-9b88-6b28e075e702/Untitled.png)
+    ![image](https://user-images.githubusercontent.com/43032377/138827115-8bf850b1-dab6-494b-a1df-c9ff8c90af69.png)
+
 
 
 ## Commit Convention
