@@ -156,7 +156,7 @@ lazy var titleLabel: UILabel = {
 
 ## 코드 리뷰 방식
 
--
+- 매일 `10:30-11:00`, 올라온 PR에 대해 review
 
 ## 회고방법
 
