@@ -13,6 +13,11 @@
 ## 🛠 BackLog
 - [BackLog](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit?usp=sharing)
 
+## 🚰 화면 플로우 차트
+<img src="https://i.imgur.com/vI2FLhv.png" width="600">
+
+[피그마에서 보기](https://www.figma.com/file/XsVvX0TyGMxvBZ2t9bqgtt/BoostBus?node-id=0%3A1)
+
 ## 🗓 데일리 스크럼 및 회의록
 
 |스프린트|일|월|화|수|목|금|토|회고|
