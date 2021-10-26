@@ -9,7 +9,7 @@
 
 - rebase merge
 - [브랜치 전략](https://www.figma.com/file/Fo539b0emEy9UvKvBuCKmZ/BBus?node-id=0%3A1)
-    ![image](https://user-images.githubusercontent.com/43032377/138827115-8bf850b1-dab6-494b-a1df-c9ff8c90af69.png)
+    ![image](https://user-images.githubusercontent.com/43032377/138880363-6c005af8-45bb-406b-b073-9377166b826b.jpg)
 
 
 
