@@ -20,7 +20,7 @@
 
 - [플로우 차트](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면-플로우-차트)
 
-- [화면별 요구사항](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면별-요구사항)
+- [화면별 기능](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면별-기능)
 
 ## 🗓 데일리 스크럼 및 회고
 
