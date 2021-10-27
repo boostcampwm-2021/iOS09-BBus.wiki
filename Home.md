@@ -14,9 +14,13 @@
 - [기타](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule#기타)
 
 ## 🛠 BackLog
-[링크](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
+- [링크](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
 
 ## 📈 Proposal
+
+- [플로우 차트](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면-플로우-차트)
+
+- [화면별 요구사항](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면별-요구사항)
 
 ## 🗓 데일리 스크럼 및 회고
 
