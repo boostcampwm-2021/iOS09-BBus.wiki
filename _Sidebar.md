@@ -5,9 +5,7 @@
 
 [🤙 Ground Rule](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule)
 
----
-
-[📗 Backlog](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
+[🛠 Backlog](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
 
 ---
 
