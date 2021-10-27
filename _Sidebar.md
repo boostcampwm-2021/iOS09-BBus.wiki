@@ -7,7 +7,7 @@
 
 [🛠 Backlog](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
 
-[🌝 Proposal](https://docs.google.com/presentation/d/1TFAGJqALxPGM3hygf8Dg6XpFNBRv3UmPFvZoykl1L8Y/edit#slide=id.gcb64e619af_2_93)
+[📈 Proposal](https://docs.google.com/presentation/d/1TFAGJqALxPGM3hygf8Dg6XpFNBRv3UmPFvZoykl1L8Y/edit#slide=id.gcb64e619af_2_93)
 
 ---
 
