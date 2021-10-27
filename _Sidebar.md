@@ -5,6 +5,8 @@
 
 [🤙 Ground Rule](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule)
 
+---
+
 <details>
   <summary>🗓 Daily Scrum</summary>
 
@@ -17,6 +19,8 @@
 
 </details>
 
+---
+
 <details>
   <summary> 👀 Retrospect </summary>
 
@@ -28,6 +32,8 @@
   * [6주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
 
 </details>
+
+---
 
 <details>
   <summary> 🏃‍♀️Sprint🏃‍♂️ </summary>
