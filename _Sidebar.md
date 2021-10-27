@@ -7,6 +7,10 @@
 
 ---
 
+[📗 Backlog](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
+
+---
+
 <details>
   <summary>🗓 Daily Scrum</summary>
 
