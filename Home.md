@@ -1,4 +1,5 @@
 ## 🚌 캠퍼들의 출퇴근을 책임진다. BoostBus!
+<img width="1034" alt="스크린샷 2021-10-27 오후 5 05 20" src="https://user-images.githubusercontent.com/43032377/139025688-9f79dd98-0100-4631-a984-70fa396d6ab6.png">
 
 ## 💁💁‍♀️Members
 |[S002_강민상](https://github.com/FreeDeveloper97)|[S013_김태훈](https://github.com/Modyhoon)|[S045_이지수](https://github.com/tmfrlrkvlek)|[S057_최수정](https://github.com/sujeong000)|
