@@ -29,6 +29,7 @@
         - [x] 프로젝트 생성
     
     * 오늘 할 일
+        - [x] github issue / PR template 작성
         - [ ] BackLog
         - [ ] 디자인 프로토타입 작성(Figma)
         - [ ] 기획서 작성
