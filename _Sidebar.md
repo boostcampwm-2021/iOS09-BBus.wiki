@@ -15,11 +15,11 @@
   <summary>🗓 Daily Scrum</summary>
 
   * [1주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-1)
-  * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
-  * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
-  * [4주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
-  * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
-  * [6주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
+  * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-2)
+  * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-3)
+  * [4주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-4)
+  * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-5)
+  * [6주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#week-6)
 
 </details>
 
