@@ -139,13 +139,6 @@ lazy var titleLabel: UILabel = {
 
 # 기타
 
-## 주차별 리더 👑
-
-- Week1 : 민상킹
-- Week2 : 태훈킹
-- Week3 : 지수퀸
-- Week4 : 수정퀸
-
 ## 서기
 
 - 데일리 스크럼 기록 : 최수정
