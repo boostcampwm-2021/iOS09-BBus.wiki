@@ -15,7 +15,7 @@
 - [기타](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Ground-Rule#기타)
 
 ## 🛠 BackLog
-- [링크](https://docs.google.com/spreadsheets/d/1u77fzTjBcgMQU_e5IxQD32rPuUcEGIojut2SzB246NI/edit#gid=0)
+- [링크](https://docs.google.com/spreadsheets/d/1X8aylLWIc5TBq4-flT4Z3-ZpsCk2mpm6J3qj7TINnh0/edit#gid=0)
 
 ## 📈 Proposal
 
