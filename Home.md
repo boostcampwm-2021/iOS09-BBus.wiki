@@ -28,7 +28,7 @@
 |스프린트|일|월|화|수|목|금|토|회고|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Week1|🛑|25|[26](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#10월26일)|[27](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#10월-27일-수)|[28](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#10월-28일-목)|[29](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Daily-Scrum#10월-29일-금)|🔵|[1](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#Week1)|
-|Week2|🛑|1|2|3|4|5|🔵|2|
+|[Week2](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/2주차-스프린트-회의록)|🛑|1|2|3|4|5|🔵|2|
 |Week3|🛑|8|9|10|11|12|🔵|3|
 |Week4|🛑|15|16|17|18|19|🔵|4|
 |Week5|🛑|22|23|24|25|26|🔵|5|
