@@ -1,15 +1,15 @@
 # Git
 
-## 브랜치 전략
+## 브랜치 전략 (2021.11.01 업데이트)
 
 - 스토리(Story) 별로 feature 브랜치 명명
 - main - develop - feature 세개의 브랜치 사용
 
 ![image](https://user-images.githubusercontent.com/43032377/138827103-f3424be2-31df-483e-bc58-14500f0953b2.png)
 
-- rebase merge
+- merge
 - [브랜치 전략](https://www.figma.com/file/Fo539b0emEy9UvKvBuCKmZ/BBus?node-id=0%3A1)
-    ![image](https://user-images.githubusercontent.com/43032377/138880363-6c005af8-45bb-406b-b073-9377166b826b.jpg)
+    ![Untitled](https://user-images.githubusercontent.com/70833900/139630499-be5515cb-f71a-41ea-8c72-9f31c1b91d30.png)
 
 
 
