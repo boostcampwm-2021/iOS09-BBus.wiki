@@ -9,7 +9,7 @@
 
 - merge
 - [브랜치 전략](https://www.figma.com/file/Fo539b0emEy9UvKvBuCKmZ/BBus?node-id=0%3A1)
-    ![Untitled](https://user-images.githubusercontent.com/70833900/139630499-be5515cb-f71a-41ea-8c72-9f31c1b91d30.png)
+    ![Untitled](https://user-images.githubusercontent.com/65349445/139630701-4d77049d-a6b4-4b41-b42f-58bf4e551aea.JPG)
 
 
 
