@@ -13,7 +13,7 @@
 
 
 
-## Commit Convention
+## Commit Convention (2021.11.01 업데이트)
 
 - [Feat] : 모델, 뷰컨, 로직 등등 구현관련
 - [Test] : UnitTest 작성
@@ -21,7 +21,7 @@
 - [Design] : UI 작업
 - [Refactor] : feat 이후 구조 변경
 - [Restyle] : 파일명, 변수명 변경, 폴더 이동 등 작은 개선사항
-- [Docs] : README 파일
+- [Docs] : 문서 수정
 - [Asset] : asset 추가
 - [Add] : 프로젝트 생성, 파일 생성, API 추가, SMP 추가
 - [Git] : 깃 머지 관련 커밋에 적용
@@ -154,9 +154,33 @@ lazy var titleLabel: UILabel = {
 - 주말 : 커밋 금지 ❌
 - 6주차 [크런치 기간] 예외
 
-## 코드 리뷰 방식
+## 코드 리뷰 방식 (2021.11.01 업데이트)
 
-- 매일 `10:30-11:00`, 올라온 PR에 대해 review
+- 매일 `스크럼 종료-11:00`, 올라온 PR에 대해 review
+
+### 리뷰 시 권장 내용
+
+- [ ]  세부 규약
+    - [ ]  MARK는 함수 바로 윗줄에 작성
+    - [ ]  Extension
+    - [ ]  클로저 매개변수
+    - [ ]  return, self 생략 금지
+    - [ ]  강제언래핑 (`!`) 금지
+    - [ ]  if else 문
+    - [ ]  guard let
+    - [ ]  매개변수 개행 기준
+    - [ ]  변수명에는 전치사 없애기
+    - [ ]  UIKit Import 시 `Label`, `ImageView` 등 타입명 명시
+    - [ ]  `get`, `set` 지양
+- [ ]  질문&고민 내용 피드백
+
+### 리뷰어 지정 방법
+
+assign으로 지정
+
+각자 나머지 3명을 번갈아가면서 지정
+
+꼬리물기 S002 → S013 → S045 → S057 → S002
 
 ## 회고방법
 
