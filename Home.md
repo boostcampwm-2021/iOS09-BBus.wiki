@@ -17,6 +17,9 @@
 ## 🛠 BackLog
 - [링크](https://docs.google.com/spreadsheets/d/1X8aylLWIc5TBq4-flT4Z3-ZpsCk2mpm6J3qj7TINnh0/edit#gid=0)
 
+## 주차별 일정
+<img src="https://user-images.githubusercontent.com/43032377/139998776-5ea586da-ae5c-4e2b-b093-ce56bf715035.png" width=400>
+
 ## 📈 Proposal
 
 - [플로우 차트](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal#-화면-플로우-차트)
