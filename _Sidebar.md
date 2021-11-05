@@ -27,7 +27,7 @@
   <summary> 👀 Retrospect </summary>
 
   * [1주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#Week1)
-  * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
+  * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#Week2)
   * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
   * [4주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
   * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
