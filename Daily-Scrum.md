@@ -197,6 +197,7 @@
             - [ ] PR 코드 리뷰 & 합치기
             - [ ] Coordinator 구조 개선
             - [ ] Color, Image 등 Asset 및 Constant에 enum으로 선언
+            - [ ] API 관련 논의
 
 # Week 4
 
