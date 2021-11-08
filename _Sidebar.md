@@ -39,7 +39,7 @@
   <summary> 🏃‍♀️Sprint🏃‍♂️ </summary>
 
   * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/2주차-스프린트-회의록)
-  * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
+  * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/3주차-스프린트-회의록)
   * [4주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
   * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
   * [6주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
