@@ -326,13 +326,16 @@
             - [x] 멘토링 피드백 반영
                 * Dynamic Dispatch
                     * `final` 명시
+                    * 담당 파트에 한해 수정
                 * closure 내에 `weak self`
-                * Base 추상 객체? 생성하여 적용
-                    * BaseViewController
-                    * ViewModel or Usecase : Protocol
-                * 코드의 중복을 줄일 수 있는 부분은 개선
+                    * 담당 파트에 한해 수정
+                * 코드 중복
                     * `.addSubviews` 만들기
+                    * Base 추상 객체? 생성하여 적용
+                        * BaseViewController
+                        * ViewModel or Usecase : Protocol
                 * BBusImage static? or 이름 저장 고민
+                    * 현행 유지
                 * **Combine** 공부의 필요성
                     * sink -> assign (Never일 때만 가능)
                     * 하나의 스트림으로 짜보는 것 해보기
