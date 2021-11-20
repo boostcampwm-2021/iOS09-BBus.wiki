@@ -1,5 +1,5 @@
 ## 🚌 캠퍼들의 출퇴근을 책임진다. BoostBus!
-<img src="https://user-images.githubusercontent.com/70833900/139217641-d617cbd9-d2fc-44a8-8435-b3b5b9d387a9.png" width="500">
+<img src="https://user-images.githubusercontent.com/64150179/142710824-0f7ae6fb-e26c-4d71-974e-56d7354f07c8.gif" width="600">
 
 
 ## 💁💁‍♀️Members
