@@ -30,7 +30,7 @@
   * [2주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#week2-회고록)
   * [3주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#week3-회고록)
   * [4주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#week-4-회고록)
-  * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
+  * [5주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Retrospect#week5-회고록)
   * [6주차](https://github.com/boostcampwm-2021/iOS09-BBus/wiki)
 
 </details>
