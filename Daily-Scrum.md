@@ -599,3 +599,46 @@
             - [ ] MovingStatus API 업데이트 주기 15 -> 20초로 변경
 
 # Week 6
+## 11월 30일 (화)
+* 오늘의 컨디션 😅
+    * S002 : 리펙토링이 더 어렵네요ㅠ
+    * S013 : 비가 갑자기 오네요 차가 막혀서 더 늦었어요 ㅜㅜ
+    * S045 : 계절 수강신청 성공하고 싶어요 여석이 없어 ㅠ
+    * S057 : 리팩토링 실패할 뻔 했습니다.. 늦게잤어요ㅠㅠ
+
+* 다 같이
+    * 어제 한 일
+        * 모두
+            * 멘토링
+            * 네트워크 관련 serial queue 제거 -> CurrentValueSubject로 교체
+            * 토큰 관련 retry 로직 변경
+        * 수정
+            - [x] StationUseCase 리팩토링
+        * 태훈
+            - [x] HomeUseCase 관련 리팩토링
+            - [x] CustomView (RefreshButton 다함, Navigation은 아직)만듬
+        * 민상
+            - [x] BusRouteUseCase 리펙토링
+            - [x] MovingStatusUseCase 리팩토링
+        * 지수 
+            - [x] Service 추상화
+            - [x] AlarmSettingUseCase 리팩토링
+    * 오늘 할 일
+        * 모두
+            - [ ] 테스트코드 작성
+            - [ ] 버그 fix
+        * 수정
+            - [ ] Search UseCase 리팩토링
+            - [ ] 정거장 화면 아래 공백 만들기 bug fix
+            - [ ] BaseViewController 리팩토링
+        * 태훈
+            - [ ] CustomView 완료
+            - [ ] GetOn, GetOff 관련 네이밍 수정
+            - [ ] 테스트 코드 작성
+            - [ ] 가로 회전 막기
+        * 지수
+            - [ ] 테스트 코드 작성
+            - [ ] location, notification 권한 요청 취소시 다시 띄울 수 있는 로직 추가
+        * 민상
+            - [ ] BaseViewController 리팩토링
+            - [ ] 테스트 코드 작성 
