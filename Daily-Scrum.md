@@ -642,3 +642,47 @@
         * 민상
             - [ ] BaseViewController 리팩토링
             - [ ] 테스트 코드 작성 
+## 12월 1일 (수)
+* 오늘의 컨디션 😅
+    * S002 : 개발 마지막 날이라니 너무나 기다렸다구...
+    * S013 : 아 테스트 너무 힘들어..
+    * S045 : 3분전 기상,,
+    * S057 : 진-짜 졸려요.
+
+* 다 같이
+    * 어제 한 일
+        * 모두
+            - [x] 테스트코드 작성 1/2
+            - [x] 버그 fix
+        * 수정
+            - [x] Search UseCase 리팩토링
+            - [x] BaseViewController 리팩토링
+            - [x] TokenManager 테스트 작성
+        * 태훈
+            - [x] CustomView 완료
+            - [ ] GetOn, GetOff 관련 네이밍 수정
+            - [x] 테스트 코드 작성 1/2
+        * 지수
+            - [x] 테스트 코드 작성 1/2
+            - [x] location, notification 권한 요청 취소시 다시 띄울 수 있는 로직 추가
+        * 민상
+            - [x] BaseViewController 리팩토링
+            - [x] 가로 회전 막기
+            - [x] 테스트 코드 작성 2/3
+    * 오늘 할 일
+        * 모두
+            - [ ] 나머지 테스트 코드 작성
+            - [ ] Github 위키, 리드미 변경사항들 반영
+            - [ ] 발표 준비
+        * 지수
+            - [ ] StationViewModel 테스트 코드 완성
+        * 민상
+            - [ ] 나머지 테스트 코드 작성
+            - [ ] 이력서 작성
+        * 태훈
+            - [ ] GetOn, GetOff 관련 네이밍 수정
+            - [ ] Persistent 테스트 마무리
+            - [ ] Home ViewModel 테스트코드 작성
+        * 수정
+            - [ ] SearchViewModel 테스트 마무리
+            - [ ] AlarmSettingViewModel 테스트 작성
