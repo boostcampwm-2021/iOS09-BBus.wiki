@@ -9,6 +9,8 @@
 
 [📈 Proposal](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/Proposal)
 
+[👩‍💻🧑‍💻 기술적 도전](https://github.com/boostcampwm-2021/iOS09-BBus/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
+
 # Log
 
 <details>
